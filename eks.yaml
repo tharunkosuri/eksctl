@@ -9,9 +9,6 @@ managedNodeGroups:
   - name: roboshop-dev
     spot: true
     instanceTypes:
-      - m5.large
-      - m5a.large
-      - c5.large
-      - c5a.large
-      - r5.large
+      - t3.xlarge
+      - t3.large
     desiredCapacity: 2
